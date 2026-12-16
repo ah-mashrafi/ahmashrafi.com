@@ -43,7 +43,7 @@ window.GROUPS = [
     ["Medium", "@ah-mashrafi", "https://medium.com/@ah-mashrafi", "medium"]
   ]},
   { id: "video", title: "Video and streaming", color: "--red", items: [
-    ["YouTube", "@ah_mashrafi", "https://www.youtube.com/@ah_mashrafi", "youtube"],
+    ["YouTube", "@ah-mashrafi", "https://www.youtube.com/@ah_mashrafi", "youtube"],
     ["Twitch", "@ah_mashrafi", "https://www.twitch.tv/ah_mashrafi", "twitch"],
     ["Kick", "@ah-mashrafi", "https://kick.com/ah-mashrafi", "kick"]
   ]}
