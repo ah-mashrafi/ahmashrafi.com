@@ -31,7 +31,7 @@
         timeZone: "Asia/Dhaka"
       });
       const updateClock = () => {
-        clock.textContent = `Dhaka, Bangladesh — ${formatter.format(new Date())} local time`;
+        clock.textContent = `Bangladesh — ${formatter.format(new Date())} local time`;
       };
       updateClock();
       setInterval(updateClock, 30000);

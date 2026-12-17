@@ -19,7 +19,7 @@ window.GROUPS = [
   { id: "code", title: "Code", color: "--blue", items: [
     ["GitHub", "ah-mashrafi", "https://github.com/ah-mashrafi", "github"],
     ["GitLab", "ah-mashrafi", "https://gitlab.com/ah-mashrafi", "gitlab"],
-    ["Stack Overflow", "Ahsan Mashrafi", "https://stackoverflow.com/users/33088871/ahsan-mashrafi", "stackoverflow"],
+    ["Stack Overflow", "mashrafi", "https://stackoverflow.com/users/33088871/ahsan-mashrafi", "stackoverflow"],
     ["Codewars", "ah-mashrafi", "https://www.codewars.com/users/ah-mashrafi", "codewars"],
     ["Codeforces", "ah-mashrafi", "https://codeforces.com/profile/ah-mashrafi", "codeforces"],
     ["HackerRank", "ah_mashrafi", "https://www.hackerrank.com/profile/ah_mashrafi", "hackerrank"],
